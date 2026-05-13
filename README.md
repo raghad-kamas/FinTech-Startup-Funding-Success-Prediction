@@ -1,4 +1,4 @@
-# FinTech Startup Success Prediction
+# FinTech Startup Funding Success Prediction
 
 ## Overview
 Machine learning dissertation project analysing factors influencing startup funding success using Crunchbase API data.
